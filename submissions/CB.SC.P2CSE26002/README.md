@@ -2,7 +2,7 @@
 
 **Student Name:** Amrish Seenu R  
 **Roll Number:** CB.SC.P2CSE26002  
-**Course:** 26CS738-Deep Learning
+**Course:** 26CS738 - Deep Learning
 
 ## About the Experiment
 
@@ -18,13 +18,15 @@ The XOR problem was investigated to understand the limitations of linear classif
 
 ## Key Observations
 
-- The Perceptron performed well on clearly linearly separable data.
+- All three frameworks achieved 100% accuracy on the clearly linearly separable binary dataset.
 - Different weights and biases can produce similar classification results.
-- Changing the learning rate, initial weights and sample order can affect the learning process.
-- A single Perceptron could not correctly classify all XOR observations, even after increasing the number of epochs.
-- Adding an interaction feature made the XOR dataset linearly separable.
+- Changing the learning rate, initial weights and sample order can affect the learning process and decision boundaries.
+- All three frameworks achieved only 50% accuracy on the original XOR dataset.
+- Adding the product of the two input features as an additional feature improved XOR accuracy to 100%.
 - Feature standardisation helped improve convergence when the input features had different numerical scales.
+- The Perceptron did not converge on overlapping data, even after increasing the number of epochs.
 - Accuracy alone was not sufficient to evaluate performance on imbalanced datasets.
+- All three frameworks achieved approximately 96.67% accuracy in the multiclass classification experiment.
 - Repeating experiments with the same settings helped obtain reproducible results.
 
 ## Conclusion
